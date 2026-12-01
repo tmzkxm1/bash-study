@@ -3,7 +3,7 @@
 ABC=123
 BCD=123
 
-if [ $ABC -le 123 ]; then
+if [ $ABC == 123 ]; then
        echo "true"
 else
        echo "false"

@@ -1,0 +1,16 @@
+= -> is equal to
+== -> is equal to 
+!= -> is not equal to #변수값을 비교할 때는 반드시 quoting 할것 ""
+
+< : is less than
+> : is greater than
+알파벳 오더에 따라 크다 /작다 판단
+Locale에 따라 알파벳 오더가 다르다
+[ .. ] 형식에서는 \<와 \> 를 사용
+[[..]] 형식에서는 <와> 사용
+
+-z -> is NULL
+-n -> si not NULL
+변수가 NULL인지 여부로 판단
+Empty treing ("")도 NULL로 판단
+설정되지 않은 변수는 NULL로 판단
